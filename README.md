@@ -2,12 +2,12 @@
 
 # Hi, I'm Rajeev Bharadwaj
 
-<img src="./goku.gif" width="220" alt="Goku" />
+<img src="./goku.gif" width="640" alt="Ultra Instinct Goku" />
 
 <br />
 
 <a href="https://github.com/rajeevbharadwaj9900">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=7AA2F7&center=true&vCenter=true&width=640&lines=Associate+Software+Engineer+%40+Accenture;Claude+Certified+Architect+%E2%80%93+Foundations+(CCA-F);Data+Engineering+%C2%B7+AI+%26+Agentic+Systems;Local-First+Tooling+%C2%B7+Linux+Ricing+%C2%B7+Gaming" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&height=44&lines=Associate+Software+Engineer+%40+Accenture;Claude+Certified+Architect+%E2%80%93+Foundations+(CCA-F);Data+Engineering+%C2%B7+AI+%26+Agentic+Systems;Local-First+Tooling+%C2%B7+Linux+Ricing+%C2%B7+Gaming" alt="Typing SVG" />
 </a>
 
 <br />
